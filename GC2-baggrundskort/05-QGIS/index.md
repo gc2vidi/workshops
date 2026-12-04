@@ -34,7 +34,7 @@ QGIS kan kun hente MVT ind i web mercator, men kan reprojektere til EPSG:25832.
    * Navn: `GeoDanmark vektor (GC2)`
    * URL: `https://test.admin.gc2.io/mapcache/workshop/gmaps/geodk.mvt@g20/{z}/{x}/{y}.mvt`
    * Min. zoom: `0`, maks. zoom: `20`
-   * Style URL: URL til din style-fil, fx `https://[bruger].github.io/[repo]/geodk.json`
+   * Style URL: URL til din style-fil, fx `https://mapcentia.github.io/vidi_configs_common/geodk.json`
 3. Dobbeltklik på forbindelsen for at tilføje laget
 
 Uden style-URL tegner QGIS alle source-layers med tilfældige farver. Du kan også indlæse stylingen bagefter: `Lagegenskaber → Symbologi → Stil → Indlæs stil...` og vælg style-filen (MapBox GL JSON).

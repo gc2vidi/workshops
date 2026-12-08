@@ -1,6 +1,6 @@
 # Desktop eller GC2 Agent?
 
-Du har nu prøvet begge måder at bruge AI med GC2 på. De bygger på det samme – GC2 MCP-serveren og GC2 skills – men harnessen er forskellig. Og som vi så i modul 01, er det harnessen, som bestemmer, hvad modellen kan og må.
+Vi har nu prøvet begge måder at bruge AI med GC2 på. De bygger på det samme, GC2 MCP-serveren og GC2 skills, men harnessen er forskellig. Og som vi så i modul 01, er det harnessen, som bestemmer, hvad modellen kan og må.
 
 ## Sammenligning
 
@@ -8,7 +8,7 @@ Du har nu prøvet begge måder at bruge AI med GC2 på. De bygger på det samme 
 |---|---|---|
 | Hvor kører den? | På GC2 serveren. Vises i browseren | På din egen PC |
 | Installation | Ingen | Node.js, GC2-cli, harness og plugin |
-| AI-abonnement | Ikke nødvendigt – er en del af GC2 | Du skal selv have et |
+| AI-abonnement | (uafklaret*) | Du skal selv have et |
 | Hvilken model? | Den, som er valgt på serveren | Den, du selv vælger |
 | Login til GC2 | Dit login i GC2-app | `gc2 login` med GC2-cli |
 | GC2 værktøjer | Ja, undtagen bruger- og klientstyring | Ja, alle |
@@ -21,6 +21,8 @@ Du har nu prøvet begge måder at bruge AI med GC2 på. De bygger på det samme 
 | Bygge en web-app | Nej, kan kun vise kode | Ja |
 | Kender den side, du står på i GC2-app | Ja | Nej |
 | Andre værktøjer end GC2 | Nej | Ja, andre plugins og MCP-servere |
+
+_*Det er betydeligt billigere at anvende en LLM gennem leverandørens eget harness. GC2 Agent anvender et API, som er betydeligt dyrere at bruge, da afregningen sker efter tokens forbrug og et ikke et fastsat abonnement. Tilgengæld kan GC2 Agent anvende lokale LLMs_
 
 ## Samme motor, forskelligt seletøj
 

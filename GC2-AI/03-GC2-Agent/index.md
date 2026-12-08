@@ -74,6 +74,7 @@ Prøv derefter disse beskeder i GC2 Agent. Husk at rette `ai_xx` til dit eget sc
    ```
    Hvilke 10 kommuner i ai_xx.kommuner har flest badesteder fra ai_xx.badevand?
    ```
+   Se også på, hvor mange badesteder der i alt er talt med. Passer det med de 1.488 i tabellen? Det vender vi tilbage til i modul 09.
 4. En ændring:
    ```
    Giv laget ai_xx.redningsstier titlen "Redningsstier" og en rød, stiplet linje med en bredde på 2 pixels.

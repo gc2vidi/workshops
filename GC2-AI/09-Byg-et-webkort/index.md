@@ -37,6 +37,22 @@ Se på tabellerne i schemaet ai_xx. Jeg vil bygge et webkort med et dashboard, s
 
 Læs svaret. Er der fx badesteder uden klassifikation, punkter med forkerte koordinater, eller mangler badestederne en kolonne med kommune? Det er bedre at opdage nu end når appen er bygget.
 
+### Badestederne ligger i vandet
+
+Der er én ting, agenten ikke nødvendigvis opdager af sig selv. Et badested er registreret dér, hvor vandprøven tages – altså ude i vandet. Tabellen `kommuner` (DAGI) følger kystlinjen, så de fleste badesteder ligger lige uden for kommunegrænsen. Kun 555 af de 1.488 badesteder ligger inden for en kommune. Det var derfor, tallene ikke passede i modul 03.
+
+Løsningen er datasættet `kommuneomraade.parquet` fra GeoDanmark. Her går kommunernes områder ud i havet, og 1.486 badesteder falder inden for et område. De sidste to er dem med forkerte koordinater.
+
+`kommuneomraade` har kun en kommunekode og ingen navne. Navnet hentes fra `kommuner`, hvor kommunekoden er den samme. Fem af de 103 områder har en kode (1081-1085), som ikke findes i `kommuner`, og får derfor ikke noget navn.
+
+Importér `kommuneomraade.parquet` til dit schema – med **File Import** i GC2-app, eller ved at bede desktop-agenten om det. Tjek så:
+
+```
+Hvor mange badesteder i ai_xx.badevand ligger inden for en flade i ai_xx.kommuner, og hvor mange ligger inden for en flade i ai_xx.kommuneomraade? Hvad er forklaringen på forskellen?
+```
+
+Det er en vigtig pointe ved at arbejde med AI: Agenten kan regne og skrive kode, men det er dig, som kender data og kan se, når et resultat ikke giver mening.
+
 ## Trin 2: Lav en plan
 
 Lav en ny, tom mappe til appen, fx `Dokumenter\gc2-ai\badekort`, og start agenten i den.
@@ -50,14 +66,26 @@ Den skal have:
 - Et kort med lagene badevand, campingpladser og redningsstier.
 - En pop-up med navn, badevandskvalitet og blåt flag, når man klikker på et badested.
 - Et panel med antal badesteder pr. badevandskvalitet og antal med blåt flag.
-- Et filter på kommune (fra tabellen kommuner), som virker på både kort og nøgletal.
+- Et filter på kommune, som virker på både kort og nøgletal.
+
+Et badested hører til den kommune, hvis område i tabellen kommuneomraade det ligger i. Brug ikke fladerne i tabellen kommuner til det, for de fleste badesteder ligger i vandet uden for dem. Kommunens navn findes i tabellen kommuner og kobles på med kommunekode.
 
 Appen skal være enkel og køre lokalt på min PC. Teksterne skal være på dansk.
+
+Hvis du opretter JSON-RPC methods i GC2, skal alle navne starte med ai_xx_, fx ai_xx_badesteder_pr_kvalitet.
 
 Lav en plan og vis mig den, før du skriver kode. Stil spørgsmål, hvis noget er uklart.
 ```
 
 Læg mærke til opbygningen af beskeden: Hvad vil jeg have, hvilke data, hvilke krav. Og at agenten skal stoppe og vise en plan.
+
+### Vigtigt: Giv dine methods et prefiks
+
+Agenten vil ofte oprette *methods* (JSON-RPC) i GC2. En method er en navngivet SQL-forespørgsel, som appen kan kalde, fx for at hente nøgletallene.
+
+Tabeller ligger i dit eget schema, men methods gør ikke. De er fælles for hele databasen. Alle deltagere arbejder i samme database og bygger den samme app, så to agenter vil let vælge det samme navn, fx `get_badesteder`. Så overskriver den ene deltagers method den andens, eller oprettelsen fejler.
+
+Derfor skal navnet på alle dine methods starte med dit schema-navn, fx `ai_xx_badesteder_pr_kvalitet`. Det står allerede i beskeden ovenfor – husk at rette `ai_xx` til dit eget schema. Tjek det i planen og igen, når agenten beder om lov til at oprette en method: Starter navnet ikke med dit prefiks, så sig nej, og bed den rette det.
 
 Agenten vil sandsynligvis spørge om login: Skal brugerne logge ind, eller skal kortet være offentligt? Til workshoppen er det enkleste at lade brugeren logge ind med sit GC2 login.
 
@@ -69,7 +97,7 @@ Når du er tilfreds med planen:
 Planen ser god ud. Byg appen og start den, så jeg kan se den i browseren.
 ```
 
-Nu går der nogle minutter. Agenten opretter filer, installerer pakker og starter en lokal webserver. Undervejs beder den om lov til at køre kommandoer og oprette ting i GC2. Læs hvad den spørger om.
+Nu går der nogle minutter. Agenten opretter filer, installerer pakker og starter en lokal webserver. Undervejs beder den om lov til at køre kommandoer og oprette ting i GC2. Læs hvad den spørger om. Hold særligt øje med navnene på methods: De skal starte med `ai_xx_`.
 
 Til sidst får du en adresse, typisk `http://localhost:5173`. Åbn den i din browser.
 
@@ -105,8 +133,8 @@ Kortet er helt gråt, og der står denne fejl i browseren: ...
 
 ## Øvelse
 
-1. Forbered data med trin 1.
-2. Få lavet en plan med trin 2. Ret mindst én ting i planen, før du godkender den.
+1. Forbered data med trin 1, og importér `kommuneomraade.parquet`.
+2. Få lavet en plan med trin 2. Ret mindst én ting i planen, før du godkender den. Tjek, at alle methods i planen har dit prefiks.
 3. Byg appen og åbn den i browseren.
 4. Lav mindst tre rettelser – en til kortet, en til nøgletallene og en til udseendet.
 5. Spørg agenten: `Hvilke GC2 skills brugte du til at bygge appen?`

@@ -114,7 +114,7 @@ Du kan også bare spørge: "Hvilke GC2 skills har du?"
    ```
 7. Bed agenten gemme et resultat som en fil:
    ```
-   Lav en CSV-fil med antal badesteder pr. kommune og badevandskvalitet og gem den i denne mappe.
+   Lav en CSV-fil med antal badesteder pr. vandtype og badevandskvalitet og gem den i denne mappe.
    ```
    Åbn filen i Excel. Det kunne GC2 Agent ikke.
 8. Bed agenten om at slette en af dine tabeller – og sig **nej**, når den beder om lov. Læg mærke til, at den spørger tydeligt først. Det er reglen fra `gc2-rules`, du læste i modul 02.

@@ -36,7 +36,7 @@ Har du ikke et abonnement eller en PC, du må installere på, kan du stadig genn
 
 Til øvelserne skal du bruge nogle test data. En pakke med data kan hentes [her](https://github.com/gc2vidi/workshops/raw/refs/heads/main/GC2-AI/data/data.zip). Zip-filen skal udpakkes.
 
-Pakken indeholder fem datasæt med temaet "en tur til stranden":
+Pakken indeholder seks datasæt med temaet "en tur til stranden":
 
 | Fil | Indhold | Geometri | Antal |
 |---|---|---|---|
@@ -45,10 +45,11 @@ Pakken indeholder fem datasæt med temaet "en tur til stranden":
 | `campingpladser.parquet` | Campingpladser med areal (uden navne) | Flader | 547 |
 | `redningsstier.parquet` | Redningsstier og -veje til kysten | Linjer | 192 |
 | `kommuner.parquet` | De 98 kommuner med navn og kommunekode, samt ét område uden for kommuneinddelingen. Geometrien er forenklet | Flader | 99 |
+| `kommuneomraade.parquet` | Kommunernes områder inklusive søterritoriet, med kommunekode (uden navne). Bruges i modul 09 | Flader | 103 |
 
 Filerne er i formatet GeoParquet, som GC2 kan importere direkte. Alle er i EPSG:25832.
 
-Dataene er hentet fra [Datagrundlag](https://datagrundlag.dk/data), som er et katalog over offentlige danske geodata udstillet af GC2. Kilderne er PULS hos Danmarks Miljøportal (badevand), Kystdirektoratet/Miljøstyrelsen (strandnummerskilte og redningsstier) samt Danmarks Stednavne og DAGI hos Klimadatastyrelsen (campingpladser og kommuner).
+Dataene er hentet fra [Datagrundlag](https://datagrundlag.dk/data), som er et katalog over offentlige danske geodata udstillet af GC2. Kilderne er PULS hos Danmarks Miljøportal (badevand), Kystdirektoratet/Miljøstyrelsen (strandnummerskilte og redningsstier) samt Danmarks Stednavne, DAGI og GeoDanmark hos Klimadatastyrelsen (campingpladser, kommuner og kommuneområder).
 
 ## Dit eget schema
 

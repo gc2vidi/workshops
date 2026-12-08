@@ -48,7 +48,7 @@ Pakken indeholder fem datasæt med temaet "en tur til stranden". De dækker hele
 
 Filerne er i formatet GeoParquet, som GC2 kan importere direkte. Alle er i EPSG:25832.
 
-Dataene er hentet fra [Datagrundlag](https://datagrundlag.s3.eu-west-1.amazonaws.com/filer/dk/catalog.json), som er et katalog over offentlige danske geodata udstillet af GC2. Kilderne er PULS hos Danmarks Miljøportal (badevand), Kystdirektoratet/Miljøstyrelsen (strandnummerskilte og redningsstier) samt Danmarks Stednavne og DAGI hos Klimadatastyrelsen (campingpladser og kommuner).
+Dataene er hentet fra [Datagrundlag](https://datagrundlag.dk/data), som er et katalog over offentlige danske geodata udstillet af GC2. Kilderne er PULS hos Danmarks Miljøportal (badevand), Kystdirektoratet/Miljøstyrelsen (strandnummerskilte og redningsstier) samt Danmarks Stednavne og DAGI hos Klimadatastyrelsen (campingpladser og kommuner).
 
 ## Dit eget schema
 

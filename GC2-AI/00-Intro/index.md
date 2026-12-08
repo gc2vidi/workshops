@@ -36,7 +36,7 @@ Har du ikke et abonnement eller en PC, du må installere på, kan du stadig genn
 
 Til øvelserne skal du bruge nogle test data. En pakke med data kan hentes [her](https://github.com/gc2vidi/workshops/raw/refs/heads/main/GC2-AI/data/data.zip). Zip-filen skal udpakkes.
 
-Pakken indeholder fem datasæt med temaet "en tur til stranden". De dækker hele landet, men er små nok til at kunne importeres på få sekunder:
+Pakken indeholder fem datasæt med temaet "en tur til stranden":
 
 | Fil | Indhold | Geometri | Antal |
 |---|---|---|---|

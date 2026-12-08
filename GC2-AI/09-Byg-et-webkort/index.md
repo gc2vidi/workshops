@@ -39,7 +39,7 @@ Læs svaret. Er der fx badesteder uden klassifikation, punkter med forkerte koor
 
 ### Badestederne ligger i vandet
 
-Der er én ting, agenten ikke nødvendigvis opdager af sig selv. Et badested er registreret dér, hvor vandprøven tages – altså ude i vandet. Tabellen `kommuner` (DAGI) følger kystlinjen, så de fleste badesteder ligger lige uden for kommunegrænsen. Kun 555 af de 1.488 badesteder ligger inden for en kommune. Det var derfor, tallene ikke passede i modul 03.
+Der er én ting, agenten ikke nødvendigvis opdager af sig selv. Et badested er registreret dér, hvor vandprøven tages – altså ude i vandet. Tabellen `kommuner` (DAGI) følger kystlinjen, så de fleste badesteder ligger lige uden for kommunegrænsen.
 
 Løsningen er datasættet `kommuneomraade.parquet` fra GeoDanmark. Her går kommunernes områder ud i havet, og 1.486 badesteder falder inden for et område. De sidste to er dem med forkerte koordinater.
 

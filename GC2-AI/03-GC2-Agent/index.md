@@ -57,6 +57,8 @@ Tre gode vaner:
 
 Start med at importere data: Brug **File Import** i GC2-app til at importere `badevand.parquet`, `kommuner.parquet` og `redningsstier.parquet` til dit schema `ai_xx`. De to øvrige filer i pakken gemmer vi til modul 07. Opret schemaet først, hvis det ikke findes. Brug evt. GC2 Agent til oprettelse af schemaet.
 
+Hvis du ikke har et desktop harness (fx Codex), så kan du upload data.zip med alle filer.
+
 Prøv derefter disse beskeder i GC2 Agent. Husk at rette `ai_xx` til dit eget schema.
 
 1. Undersøg:

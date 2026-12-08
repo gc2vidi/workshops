@@ -34,7 +34,7 @@ Du kan ikke ødelægge noget ved at køre kommandoerne i denne workshop.
 node --version
 ```
 
-Du skal se et versionsnummer, fx `v22.11.0`. Versionen skal være 20 eller højere.
+Du skal se et versionsnummer, fx `v26.14.0`. Versionen skal være 20 eller højere.
 
 ## 2. Installer GC2-cli
 

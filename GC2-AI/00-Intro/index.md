@@ -57,4 +57,4 @@ Alle deltagere arbejder i den samme database. Derfor skal du lave dine ting i di
 ## Øvelse
 
 - Log ind i GC2-app.
-- Hent data-pakken og udpak den et sted, hvor du kan finde den igen, fx i `Dokumenter\gc2-ai`.
+- Hent data-pakken og udpak den et sted, hvor du kan finde den igen, fx i `Dokumenter\gc2-ai`. Bemærk, at du ikke behøver at udpakke den, hvis du vil uploade det hele på en gang.

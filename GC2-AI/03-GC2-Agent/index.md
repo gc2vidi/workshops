@@ -12,6 +12,8 @@ Agenten svarer på det sprog, du skriver på.
 
 Panelet kan stå åbent, mens du bruger resten af GC2-app. Agenten ved, hvilken side du står på. Står du fx på kortet, kan du skrive "dette lag" uden at forklare, hvilket lag du mener.
 
+Øverst er der en en *Ny chat* knap, som rydder context og starter en ny chat.
+
 ## Læse og skrive
 
 Agenten skelner mellem to slags handlinger:
@@ -55,9 +57,7 @@ Tre gode vaner:
 
 ## Øvelse
 
-Start med at importere data: Brug **File Import** i GC2-app til at importere `badevand.parquet`, `kommuner.parquet` og `redningsstier.parquet` til dit schema `ai_xx`. De to øvrige filer i pakken gemmer vi til modul 07. Opret schemaet først, hvis det ikke findes. Brug evt. GC2 Agent til oprettelse af schemaet.
-
-Hvis du ikke har et desktop harness (fx Codex), så kan du upload data.zip med alle filer.
+Start med at importere data: Brug **File Import** i GC2-app til at importere `badevand.parquet`, `kommuner.parquet` og `redningsstier.parquet` til dit schema `ai_xx`. De to øvrige filer i pakken gemmer vi til modul 07. Opret schemaet først, hvis det ikke findes. Brug evt. GC2 Agent til oprettelse af schemaet. Hvis du ikke har et desktop harness (fx Codex), så kan du upload `data.zip` med alle filer.
 
 Prøv derefter disse beskeder i GC2 Agent. Husk at rette `ai_xx` til dit eget schema.
 

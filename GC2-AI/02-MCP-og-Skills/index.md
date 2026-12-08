@@ -33,13 +33,13 @@ Navnene følger et mønster: `get` læser, `post` opretter, `patch` ændrer og `
 └──────────────┘         └────────────────┘         └───────┘
 ```
 
-MCP-serveren logger ikke selv ind. Den bruger det login, du har lavet med GC2-cli. Agenten kan derfor præcis det samme, som din GC2 bruger kan.
+MCP-serveren logger ikke selv ind. Den bruger det login, du har lavet med GC2-cli (desktop brug) eller logget ind med i GC2 app (browser brug). Agenten kan derfor præcis det samme, som din GC2 bruger kan.
 
 ## Skills – vejledningerne
 
 Værktøjer er ikke nok. Modellen skal også vide, hvordan de bruges rigtigt i GC2: Hvordan importerer man en fil i to trin? Hvordan er klasser og styles bygget op? Hvad må man aldrig gøre uden at spørge?
 
-Det står i *Skills*. En skill er en vejledning skrevet til agenten – i praksis en mappe med en tekstfil, `SKILL.md`.
+Det står i *Skills*. En skill er en vejledning skrevet til agenten. I praksis en mappe med en tekstfil, `SKILL.md`.
 
 Det smarte ved skills er, at de ikke fylder i konteksten, før der er brug for dem:
 

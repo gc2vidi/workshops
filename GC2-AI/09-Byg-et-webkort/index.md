@@ -1,10 +1,10 @@
 # Byg et webkort og et dashboard
 
-Indtil nu har vi brugt AI til at arbejde *i* GC2. I dette sidste modul lader vi agenten bygge noget *oven på* GC2: en lille web-app med et kort og et dashboard, som henter data fra din database.
+Indtil nu har vi brugt AI til at arbejde **i** GC2. I dette sidste modul lader vi agenten bygge noget **oven på** GC2: en lille web-app med et kort og et dashboard, som henter data fra din database.
 
 Det er her, desktop-agenten for alvor adskiller sig fra GC2 Agent. Den skal oprette filer, installere pakker og starte en lokal webserver – og det kan kun lade sig gøre på din egen PC.
 
-**Har du ikke Claude Code eller Codex?** Så følg med på underviserens skærm eller sæt dig sammen med én, som har. Du kan være med i den første del: at forberede data med GC2 Agent. Og den vigtigste læring i modulet er ikke at trykke på tasterne, men at se, hvordan man beskriver en opgave og retter den til undervejs.
+**Har du ikke Claude Code eller Codex?** Så følg med på skærmen. Den vigtigste læring i modulet er ikke at trykke på tasterne, men at se, hvordan man beskriver en opgave og retter den til undervejs.
 
 ## Hvad skal vi bygge?
 
@@ -57,7 +57,7 @@ Appen skal være enkel og køre lokalt på min PC. Teksterne skal være på dans
 Lav en plan og vis mig den, før du skriver kode. Stil spørgsmål, hvis noget er uklart.
 ```
 
-Læg mærke til opbygningen af beskeden: Hvad vil jeg have, hvilke data, hvilke krav – og at agenten skal stoppe og vise en plan.
+Læg mærke til opbygningen af beskeden: Hvad vil jeg have, hvilke data, hvilke krav. Og at agenten skal stoppe og vise en plan.
 
 Agenten vil sandsynligvis spørge om login: Skal brugerne logge ind, eller skal kortet være offentligt? Til workshoppen er det enkleste at lade brugeren logge ind med sit GC2 login.
 

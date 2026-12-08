@@ -12,7 +12,7 @@ Det er værd at huske tre ting om en LLM:
 
 - **Den kan kun læse og skrive tekst.** Den kan ikke selv slå op i din database, åbne en fil eller gå på nettet.
 - **Den husker ikke noget fra gang til gang.** Hver gang man spørger, skal modellen have hele samtalen forfra for at kunne følge med.
-- **Den ved kun det, den er trænet på.** Den kender ikke dine data, og den kender ikke nødvendigvis den nyeste udgave af GC2.
+- **Den ved kun det, den er trænet på.** Den kender ikke dine data, og den kender ikke nødvendigvis den nyeste udgave af GC2 eller den seneste GeoDanmark specifikation.
 
 ## Tokens og kontekst
 
@@ -29,7 +29,7 @@ Det har to praktiske konsekvenser:
 
 Hvordan kan en model, som kun skriver tekst, så oprette en tabel i GC2? Det sker gennem *tools* (værktøjer).
 
-Modellen får en liste over værktøjer, den må bruge, fx "hent liste over schemaer" eller "kør SQL". Når modellen vil bruge et værktøj, skriver den en besked om det i et aftalt format. Programmet omkring modellen udfører selve kaldet og sender resultatet tilbage til modellen som tekst.
+Modellen får en liste over værktøjer, den må bruge, fx "hent liste over schemaer" eller "kør SQL". Når sprogmodellen vil bruge et værktøj, skriver den en besked om det i et aftalt format. Programmet omkring modellen udfører selve kaldet og sender resultatet tilbage til modellen som tekst.
 
 Modellen udfører altså aldrig selv noget. Den beder om at få noget udført.
 
@@ -92,7 +92,7 @@ Samme model kan altså opføre sig meget forskelligt, alt efter hvilken harness 
 
 Fordi en agent kan ændre og slette ting, har alle harnesses en form for tilladelsesstyring. Typisk må agenten læse frit, mens den skal spørge dig, før den ændrer noget.
 
-Tommelfingerregel: **Læs hvad agenten vil gøre, før du godkender.** Det er dig, som har ansvaret for det, der sker i din database.
+God regel: **Læs hvad agenten vil gøre, før du godkender!**
 
 ## Opsummering
 
@@ -105,6 +105,3 @@ Tommelfingerregel: **Læs hvad agenten vil gøre, før du godkender.** Det er di
 | Agent | En LLM, som bruger tools i en løkke for at løse en opgave |
 | Harness | Programmet omkring modellen, som udfører tools og styrer tilladelser |
 
-## Øvelse
-
-- Tænk over hvilke harnesses eller AI-chatbots har du selv prøvet? Kunne de udføre handlinger, eller kunne de kun svare?

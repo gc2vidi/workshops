@@ -1,12 +1,12 @@
 # GC2 Agent – AI i browseren
 
-GC2 Agent er en AI-chat, som er bygget ind i GC2-app. Du skal ikke installere noget og du skal ikke have et abonnement hos en AI-leverandør. Du logger ind i GC2-app, som du plejer, og agenten arbejder som dig med dine rettigheder.
+GC2 Agent er en AI-chat, som er bygget ind i GC2-app. Du skal ikke installere noget. Du logger ind i GC2-app, som du plejer, og agenten arbejder som dig med dine rettigheder.
 
 ## Sådan åbner du agenten
 
 1. Log ind i GC2-app.
 2. Klik på knappen **AI** øverst til højre.
-3. Der åbnes et panel i højre side med titlen **GC2 AI**. Skriv din besked i feltet nederst og tryk Enter.
+3. Der åbnes et panel i højre side med titlen **GC2 Agent**. Skriv din besked i feltet nederst og tryk Enter.
 
 Agenten svarer på det sprog, du skriver på.
 
@@ -28,7 +28,7 @@ Afviser du et kald, prøver agenten ikke igen. Den spørger i stedet, hvad du vi
 
 ## Det kan agenten ikke
 
-Nogle ting er helt spærret i GC2 Agent – også selv om du godkender:
+Nogle ting er helt spærret i GC2 Agent:
 
 - Oprette, ændre eller slette brugere.
 - Oprette, ændre eller slette OAuth-klienter.

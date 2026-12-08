@@ -13,7 +13,7 @@ Begge dele bruger de samme GC2 værktøjer og den samme viden om GC2. Forskellen
 
 - De vigtigste begreber: LLM, agent, harness, MCP og Skills.
 - At bruge GC2 Agent i browseren.
-- At installere GC2 Plugin i Claude Code og/eller Codex på Windows.
+- At installere GC2 Plugin i Claude Code og/eller Codex på desktop (Windows).
 - Hvornår du skal vælge det ene frem for det andet.
 - At få AI'en til at bygge et webkort og et lille dashboard oven på dine GC2 data.
 

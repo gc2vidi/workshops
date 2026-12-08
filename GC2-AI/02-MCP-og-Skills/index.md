@@ -9,7 +9,7 @@ Det er netop de to ting, MCP og Skills leverer.
 
 ## MCP – værktøjerne
 
-MCP står for Model Context Protocol. Det er en åben standard for, hvordan en harness får værktøjer fra et andet program. Programmet, som udbyder værktøjerne, kaldes en *MCP-server*.
+MCP står for Model Context Protocol. Det er en åben standard for, hvordan en harness får værktøjer fra et andet program. Programmet, som udbyder værktøjerne, kaldes en MCP-server.
 
 Man kan sammenligne det med WMS og WFS: Fordi der er en standard, kan QGIS tale med alle WMS-servere. På samme måde kan alle harnesses, som forstår MCP, bruge alle MCP-servere.
 
@@ -33,11 +33,11 @@ Navnene følger et mønster: `get` læser, `post` opretter, `patch` ændrer og `
 └──────────────┘         └────────────────┘         └───────┘
 ```
 
-MCP-serveren logger ikke selv ind. Den bruger det login, du har lavet med GC2-cli. Agenten kan derfor præcis det samme, som din GC2 bruger kan – hverken mere eller mindre.
+MCP-serveren logger ikke selv ind. Den bruger det login, du har lavet med GC2-cli. Agenten kan derfor præcis det samme, som din GC2 bruger kan.
 
 ## Skills – vejledningerne
 
-Værktøjer er ikke nok. Modellen skal også vide, *hvordan* de bruges rigtigt i GC2: Hvordan importerer man en fil i to trin? Hvordan er klasser og styles bygget op? Hvad må man aldrig gøre uden at spørge?
+Værktøjer er ikke nok. Modellen skal også vide, hvordan de bruges rigtigt i GC2: Hvordan importerer man en fil i to trin? Hvordan er klasser og styles bygget op? Hvad må man aldrig gøre uden at spørge?
 
 Det står i *Skills*. En skill er en vejledning skrevet til agenten – i praksis en mappe med en tekstfil, `SKILL.md`.
 
@@ -46,7 +46,7 @@ Det smarte ved skills er, at de ikke fylder i konteksten, før der er brug for d
 1. Fra start får modellen kun en liste med navn og en kort beskrivelse af hver skill.
 2. Når en opgave passer på en beskrivelse, indlæser agenten selv hele vejledningen.
 
-GC2 har 25 skills. Nogle eksempler:
+GC2 har 26 skills. Nogle eksempler:
 
 | Skill | Emne |
 |---|---|
@@ -89,7 +89,7 @@ Use MCP tools first:
 
 ## GC2 Plugin – det hele i én pakke
 
-Et *plugin* er en pakke, som en harness kan installere i ét hug. GC2 Plugin indeholder:
+Et "plugin" er en pakke, som en harness kan installere i ét hug. GC2 Plugin indeholder:
 
 - GC2 MCP-serveren (værktøjerne)
 - Alle GC2 skills (vejledningerne)

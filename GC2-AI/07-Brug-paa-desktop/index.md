@@ -29,7 +29,7 @@ GC2 Plugin har en skill, som hedder `gc2-login`. Med den kan agenten selv starte
 Skriv fx:
 
 ```
-Log mig ind i GC2 på https://test.admin.gc2.io
+Log mig ind i GC2 på https://workshop.admin.gc2.io
 ```
 
 Så sker der følgende:

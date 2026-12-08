@@ -23,7 +23,10 @@ Du kan ikke ødelægge noget ved at køre kommandoerne i denne workshop.
 
 ## 1. Installer Node.js
 
-1. Gå til [nodejs.org](https://nodejs.org/) og hent **LTS** udgaven til Windows.
+1. Gå til [nodejs.org](https://nodejs.org/en/download) og hent **LTS** udgaven til Windows.
+
+(Enten kør `winget install OpenJS.NodeJS.LTS` i PowerShell. Eller hent en msi fil fra download siden)
+
 2. Kør installeren og behold standard-valgene.
 3. Åbn en ny PowerShell og tjek, at det virker:
 
